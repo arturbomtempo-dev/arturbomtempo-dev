@@ -86,7 +86,7 @@ Turning ideas into reality through software has always been my goal. My journey 
 
 ### Mobile
 
-[![Mobile Development Skills](https://skillicons.dev/icons?i=swift,kotlin)](https://github.com/arturbomtempo-dev)
+[![Mobile Development Skills](https://skillicons.dev/icons?i=swift,kotlin,flutter)](https://github.com/arturbomtempo-dev)
 
 <br>
 
